@@ -2,6 +2,13 @@
 
 LeaderCon is a construction accounts and project workspace, developed by Alesh. It replaces the original Sumanik Accounts prototype with organization-scoped vendors, a posted financial ledger, projects and sites, private documents, BOQ and Measurement Book reviews, contractor bills, procurement, labour, reports, derived follow-ups, and a workspace-scoped AI assistant.
 
+## Project Vision
+
+LeaderCon aims to make AI-powered infrastructure management accessible to small and medium-sized construction contractors. The project focuses on reducing manual accounting, improving financial transparency, automating construction document analysis, and identifying billing discrepancies through intelligent automation.
+
+The platform is currently under active development.
+
+
 ## Run locally
 
 1. Install Node.js 20.9 or later and run `npm install`.
